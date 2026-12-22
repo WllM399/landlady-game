@@ -1,88 +1,105 @@
 # Drehbuch: Die Wirtin
 
-Ein lineares Point-and-Click-Erzählspiel in acht Szenen. Die Spielerin oder der Spieler bewegt keine Figur, sondern klickt Hinweise an und wechselt mit „Zurück“ und „Weiter“ zwischen den Orten. Die Hinweise erscheinen einzeln in der unten aufgeführten Reihenfolge: Nach jedem Klick wird der nächste Punkt sichtbar. Erst wenn alle Hinweise einer Szene untersucht sind, geht es weiter. Jeder Hinweis ergänzt das Notizbuch. Es gibt keine erfundenen Nebenhandlungen oder alternativen Enden.
+Die zehn Szenen erscheinen in dieser Reihenfolge. Nach jedem Klick erscheint der nächste Hinweis. Mit „Weiter“ geht es zur nächsten Szene.
 
 ## 1. Die Straße
 
-**Ort:** Bath, vor der Pension.  
-**Bild:** Eine ruhige Straße, das beleuchtete Schild „Bed & Breakfast“ und ein warmes Fenster.  
-**Erzählung:** Billy Weaver kommt nach Bath und sucht am Abend ein Zimmer.
+**Bild:** images/scene1.jpeg  
+**Ort:** Bath  
+**Erzählung:** Billy Weaver kommt nach Bath. Noch am selben Abend sucht er nach einer Unterkunft.
 
-- **Schild untersuchen:** Billy entdeckt das Bed & Breakfast und geht näher heran.
-- **Fenster untersuchen:** Der Salon wirkt warm und einladend.
-- **Haustür anklicken:** Billy klingelt. Weiter zur Pension.
+- **Das Schild:** Ein schlichtes Schild weist auf ein Bed & Breakfast hin. Billy braucht ein Zimmer und tritt näher.
+- **Das Fenster:** Im Fenster sieht Billy einen warmen, stillen Salon. Die Pension wirkt einladender als die Hotels, an denen er vorbeigekommen ist.
+- **Die Haustür:** Billy entscheidet sich für die Pension und klingelt.
 
 ## 2. Der Salon
 
-**Ort:** Wohnzimmer der Pension.  
-**Bild:** Kamin, Sofa, Vogel und Dackel. Die beiden Tiere wirken lebendig, sind aber ausgestopft.  
-**Erzählung:** Billy wird freundlich empfangen und in den Salon geführt.
+**Bild:** images/scene2.jpeg  
+**Ort:** Die Pension  
+**Erzählung:** Billy wird freundlich begrüßt und in den Salon geführt.
 
-- **Vogel untersuchen:** Ein ausgestopfter Vogel sitzt regungslos im Käfig.
-- **Dackel untersuchen:** Auch der Hund ist ausgestopft und gilt der Gastgeberin als eines ihrer kleinen Haustiere.
-- **Wirtin ansehen:** Ihre ruhige, freundliche Art macht den seltsamen Salon zunächst normal.
+- **Der Vogel:** Ein ausgestopfter Vogel sitzt regungslos im Käfig. Sein Gefieder sieht aus, als könnte er jeden Augenblick auffliegen.
+- **Der Hund:** Der ausgestopfte Dackel liegt neben dem Kamin. Sie zählt ihn zu ihren kleinen Haustieren.
+- **Die Wirtin:** Ruhig und zuvorkommend spricht sie mit Billy. So wirken selbst die stillen Tiere im Zimmer beinahe selbstverständlich.
 
-## 3. Das Gästebuch
+## 3. Das Zimmer für die Nacht
 
-**Ort:** Am Tisch im Salon.  
-**Bild:** Das aufgeschlagene Buch zeigt zwei deutlich lesbare Namen.  
-**Erzählung:** Billy trägt sich ein und bemerkt, wie wenige Gäste vor ihm dort gewohnt haben.
+**Bild:** images/scene3.jpeg  
+**Ort:** Billys Zimmer  
+**Erzählung:** Oben zeigt die Gastgeberin Billy sein Zimmer. Er beginnt auszupacken.
 
-- **Buch untersuchen:** Es gibt nur wenige Einträge.
-- **Namen lesen:** Christopher Mulholland und Gregory Temple waren frühere Gäste.
-- **Teetisch ansehen:** Am Teetisch bittet die Gastgeberin Billy, Platz zu nehmen.
+- **Das Bett:** Das Bett ist vorbereitet. Billy schaut sich in dem gemütlichen Zimmer um.
+- **Der Koffer:** Auf dem Bett steht sein offener Koffer. Billy nimmt seine Kleidung heraus.
+- **Der Ofen:** Der Ofen wärmt das Zimmer. Danach geht Billy wieder hinunter, um sich ins Gästebuch einzutragen.
 
-## 4. Die letzte Antwort
+## 4. Das Gästebuch
 
-**Ort:** Am Teetisch im Salon.  
-**Bild:** Billy sitzt auf dem Sofa; zwischen ihm und der Wirtin steht eine Porzellantasse.  
-**Erzählung:** Billy fragt, ob es in den letzten Jahren noch andere Gäste gab. Sie antwortet, es gebe nur ihn. Das ist der letzte Satz von Dahls Geschichte; unmittelbar danach setzt die Fortsetzung aus ihrer Sicht ein.
+**Bild:** images/scene4.jpeg  
+**Ort:** Der Salon  
+**Erzählung:** Nach dem Auspacken kehrt Billy in den Salon zurück und trägt sich ins Gästebuch ein. Auf dem Tisch steht schon Tee bereit.
 
-- **Tasse untersuchen:** Billy trinkt Tee, der leicht nach Bittermandeln schmeckt. Dabei erwähnt sie, dass Mr. Mulholland ebenfalls viel Tee getrunken habe.
-- **Billy ansehen:** Laut ihr seien Mulholland und Temple nie fortgegangen und noch im Haus. Billy starrt in eine Ecke des Zimmers.
-- **Letzte Antwort anklicken** *(erst nach den beiden anderen Hinweisen)*: Billy fragt nach früheren Gästen. Auf seine Frage lächelt sie: „Nein, mein Lieber. Nur Sie.“ Dahls Geschichte endet hier. In der Fortsetzung gluckst Billy leise und trocken, die Tasse gleitet aus seinen Fingern, und sein Körper sinkt ins Sofa. Am Hals spürt sie keinen Puls. Billy ist tot.
+- **Das Gästebuch:** Zwischen den Seiten liegen nur wenige Einträge. Die beiden Namen aus der Vergangenheit stechen sofort heraus.
+- **Die Namen:** Christopher Mulholland und Gregory Temple hatten beide in der Pension gewohnt. Über sie spricht die Gastgeberin, als seien sie noch in der Nähe.
+- **Der Teetisch:** Die Gastgeberin bittet Billy, Platz zu nehmen. Sein Tee steht bereits bereit.
 
-## 5. Der Irrtum
+## 5. Billy bricht zusammen
 
-**Ort:** Küche und Arbeitsfläche.  
-**Bild:** Brille auf dem Küchentisch, Arbeitsfläche und die Medizin, die ich am Vortag geholt habe.  
-**Erzählung:** Ich sacke weinend zusammen. Dann kommt mir ein schrecklicher Gedanke. Hellwach eile ich in die Küche, um meine Brille zu holen.
+**Bild:** images/scene5.jpeg  
+**Ort:** Der Salon  
+**Erzählung:** Beim Tee hatte die Gastgeberin erzählt, dass die früheren Gäste noch im Haus seien. Billy blickte starr in die Ecke und fragte nach weiteren Gästen.
 
-- **Brille untersuchen:** Meine Brille liegt auf dem Küchentisch. Ich setze sie auf und erkenne erschrocken, dass ich im Dunkeln Tee und Medikament verwechselt habe.
-- **Medizin ansehen:** Das Mittel hatte ich am Tag zuvor aus der Apotheke geholt. Die Frau hinter dem Tresen hatte mich gewarnt, dass es bei falscher Einnahme sehr tödlich sei.
-- **Hintertür ansehen:** Ich winke vom Küchenfenster. Mein Nachbar Mr. Henderson kommt durch die Hintertür. Als er Billy sieht, fragt er: „Was hast du getan?“ Ich erkläre aufgelöst, dass es ein Unfall war. Auch Arthur wird kreidebleich und sagt, wir dürften auf keinen Fall die Polizei rufen.
+- **Die Gastgeberin:** Billy fragt, ob es in den letzten zwei oder drei Jahren außer den beiden früheren Gästen noch jemanden gegeben habe. Sie lächelt: »Nein, mein Lieber. Nur Sie.« Der Tee hatte leicht nach Bittermandeln geschmeckt.
+- **Billy:** Dann gluckste Billy plötzlich leise und trocken. Sein Körper sank auf dem Sofa zusammen. Erschrocken beugte sich die Wirtin zu ihm.
+- **Die Tasse:** Die Porzellantasse glitt aus seinen starren Fingern und schlug auf dem Teppich auf. Als die alte Dame ihre Hand an seinen Hals legte, fühlte sie keinen Puls mehr. Billy war tot.
 
-## 6. Die Vergangenheit
+## 6. Der Irrtum
 
-**Ort:** Keller und Erinnerung der Wirtin.  
-**Bild:** Die Kellertreppe und Billys verhüllter Körper. Die Erzählung erinnert an John und Arthur; zusätzliche Beweisstücke sind nicht abgebildet.  
-**Erzählung:** Arthur und mein Ehemann John hatten vor Jahren Christopher Mulholland und Gregory Temple gezielt umgebracht. Wegen Wettschulden erstickten sie die Gäste im Schlaf mit Kissen, stahlen ihre Uhren und Wertgegenstände und bezahlten damit ihre Schulden. John wurde als Täter verdächtigt und sitzt seitdem im Gefängnis. Arthur entkam knapp. Eine weitere Leiche könnte die früheren Fälle wieder aufrollen.
+**Bild:** images/scene6.jpeg  
+**Ort:** Die Küche  
+**Erzählung:** Die Wirtin sackte weinend zusammen. Dann kam ihr ein schrecklicher Gedanke. Sofort eilte sie in die Küche, um ihre Brille zu holen.
 
-- **Erinnerung untersuchen:** Sie erinnert sich an die Morde, die Wettschulden, Johns Gefängnisstrafe und Arthurs knappe Flucht.
-- **Kellertreppe untersuchen:** Arthur sagt, sie sollten Billy erst einmal im Keller verstecken. Gemeinsam tragen sie die Leiche hinunter.
-- **Drei Tage später:** Arthur kehrt zurück, um die Leiche loszuwerden. Plötzlich klopft es heftig an der Haustür.
+- **Die Brille:** Auf dem Küchentisch lag ihre Brille. Sie setzte sie auf und schaute erschrocken zur Arbeitsfläche. Im Dunkeln hatte sie Tee mit ihrem Medikament verwechselt.
+- **Das Medikament:** Am Vortag hatte die Gastgeberin das Medikament aus der Apotheke geholt. Die Frau hinter dem Tresen hatte sie vor den tödlichen Folgen einer falschen Einnahme gewarnt. Nun begriff sie ihren Irrtum.
+- **Das Küchenfenster:** Hektisch winkte die Wirtin vom Küchenfenster aus nach draußen. Nach ein paar Minuten kam ihr Nachbar Mr. Henderson durch die Hintertür. Als er Billy auf dem Sofa sah, fragte er: »Was hast du getan?« Aufgelöst erklärte sie Arthur, es sei ein Unfall gewesen: Ohne ihre Brille habe sie Tee und Medikament verwechselt. Auch Arthur war kreidebleich. Er sagte sofort, dass sie auf keinen Fall die Polizei rufen dürften.
 
-## 7. Besuch aus der Vergangenheit
+## 7. Im Keller
 
-**Ort:** Haustür der Pension.  
-**Bild:** Billys Vater steht mit zwei uniformierten Beamten vor dem Haus. Ein Beamter bringt Billys Leiche aus dem Keller.  
-**Erzählung:** Als ich die Tür öffne, sehe ich einen Mann, der Mr. Weaver ähnlich sieht, und zwei Männer in Uniform. Sie suchen Billy. Ein Nachbar hat ihn meine Pension betreten sehen.
+**Bild:** images/scene7.jpeg  
+**Ort:** Im Haus  
+**Erzählung:** Arthur und die Wirtin durften die Polizei nicht rufen. Eine weitere Leiche könnte die früheren Fälle wieder aufrollen.
 
-- **Inspektor anhören:** Billys Vater erklärt, dass seine Spur nach Bath führt, und bittet mit seinen beiden Beamten um Antworten.
-- **Arthur im Keller:** Die Beamten drängen in den Flur. Arthur wird aus dem Keller gezerrt; hinter ihm trägt ein weiterer Beamter Billys leblosen Körper herauf.
-- **Festnahme:** Nach einer kurzen Stille schreit der Inspektor mit Tränen in den Augen: „Sie sind beide festgenommen wegen Mordes!“
+- **Die Kellertreppe:** »Wir müssen ihn hier wegschaffen. Legen wir ihn erst einmal in den Keller, bis wir eine Lösung finden!«, sagte Arthur. Zusammen packten sie Billys Leiche und trugen sie über die knarrenden Stufen hinunter.
+- **Billys Leiche:** Unten legten sie Billys leblosen Körper auf den Kellerboden. Dort sollte er bleiben, bis sie einen Plan hatten.
+- **Der Kalender:** Drei Tage später kam Arthur zurück, um alles vorzubereiten und die Leiche loszuwerden. Dabei erinnerte sich die Wirtin an die früheren Gäste.
 
-## 8. Der letzte Knall
+## 8. Die früheren Gäste
 
-**Ort:** Vor der Pension.  
-**Bild:** Arthur flieht über das Pflaster; der Inspektor hebt seine Waffe, eine Menschenmenge hat sich versammelt.  
-**Erzählung:** Wir werden nach draußen geführt. Ein Polizeiwagen und Schaulustige warten dort. Als Arthur seine Frau sieht, verliert er die Fassung. Er reißt sich los und versucht zu fliehen. Ein Schuss fällt; Arthur bricht getroffen zusammen. Der Inspektor hebt seine Dienstwaffe und zielt auf mich. Dann schießt er. Die Kugel trifft mich, und ich sterbe.
+**Bild:** images/scene8.jpeg  
+**Ort:** Erinnerung  
+**Erzählung:** Der Gedanke an einen Polizeibesuch ließ die Gastgeberin an die früheren Gäste denken.
 
-- **Arthurs Flucht ansehen:** Als Arthur seine Frau sieht, reißt er sich los und flieht. Ein Schuss fällt; er bricht getroffen auf dem Kopfsteinpflaster zusammen.
-- **Inspektor ansehen:** Ich sehe seine Waffe. Der Inspektor schießt auf mich. Der Schuss trifft mich, und ich sterbe.
+- **Christopher Mulholland:** Christopher Mulholland war einer der früheren Gäste. Er wurde im Schlaf getötet und seiner Wertsachen beraubt.
+- **Gregory Temple:** Auch Gregory Temple wurde im Schlaf getötet. Seine Wertsachen wurden gestohlen.
+- **John:** Ihr Mann John hatte beim Pferderennen hohe Wettschulden gemacht. Er und Arthur wollten ihre Schulden mit den gestohlenen Wertsachen bezahlen.
+- **Arthur:** Arthur war Johns Komplize. John wurde verdächtigt und sitzt im Gefängnis; Arthur entkam knapp.
 
-## Übergang und Bedienung
+## 9. Besuch aus der Vergangenheit
 
-Der Übergang liegt in Szene 4: Dahls letzter Satz lautet, dass Billy der einzige Gast sei. Unmittelbar danach beginnt die Fortsetzung mit dem Glucksen und dem Fall der Tasse. Ab diesem Moment erzählt sie in der Ich-Form. Zwischen den Texten liegt kein erfundenes Ereignis.
+**Bild:** images/scene9.jpeg  
+**Ort:** Die Haustür  
+**Erzählung:** Nach dem heftigen Klopfen öffnete die alte Dame die Tür. Ein Mann, der Mr. Weaver ähnlich sah, stand vor ihr. Neben ihm warteten zwei Männer in Uniform.
 
-Die oberen Knöpfe öffnen das **Notizbuch** und die **Ortskarte**. Das Notizbuch zeigt gefundene Spuren und fasst erreichte Szenen zusammen. Die Karte erlaubt den Wechsel zu bereits besuchten Orten. **Zurück** zeigt die vorige Szene; **Von vorn** löscht den gespeicherten Spielstand. Die anklickbaren Stellen sind nur durch einen schwachen Umriss angedeutet und treten beim Darüberfahren deutlicher hervor.
+- **Die Wirtin:** Die Wirtin öffnete die Tür. Zwei uniformierte Männer warteten vor ihr.
+- **Mr. Weaver:** Der Mann erinnerte sie an Mr. Weaver. Er erklärte, dass er seinen Sohn Billy suche. Ein Nachbar hatte Billy in die Pension gehen sehen.
+- **Die Handschellen:** Die Beamten drängten an ihr vorbei. Arthur wurde aus dem Keller geholt, ein weiterer Beamter brachte Billys Leiche herauf. Der Inspektor nahm Arthur und die Wirtin wegen Mordes fest.
+
+## 10. Der letzte Knall
+
+**Bild:** images/scene10.jpeg  
+**Ort:** Vor der Pension  
+**Erzählung:** Die Beamten führten Arthur und die Wirtin hinaus. Ein Polizeiwagen und Schaulustige warteten dort. Als Arthur seine Frau erblickte, verlor er die Fassung.
+
+- **Arthurs Flucht:** Als Arthur seine Frau erblickte, riss er sich los und wollte fliehen. Alles ging so schnell, dass die Wirtin kaum etwas erkennen konnte. Plötzlich fiel ein Schuss. Arthur brach getroffen zusammen und blieb leblos auf dem Kopfsteinpflaster liegen.
+- **Der Inspektor:** Die alte Dame drehte den Kopf und sah in die tränenverquollenen Augen des Inspektors. Er hob seine Dienstwaffe und zielte auf ihren Kopf. Der Schuss traf sie tödlich.
+
+Die Ortskarte und das Notizbuch zeigen die bereits erreichten Szenen. „Von vorn“ setzt den Spielstand zurück.
