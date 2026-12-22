@@ -450,8 +450,8 @@ h1 {
 .journal-empty { color: var(--muted); font-style: italic; }
 
 .page-footer {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
   gap: 20px;
   padding: 22px 0 30px;
   border-top: 1px solid var(--line);
@@ -460,6 +460,10 @@ h1 {
 }
 
 .page-footer p { margin: 0; }
+.page-footer h2, .page-footer h3 { margin: 0 0 8px; color: var(--ink); font-family: var(--display); }
+.page-footer h2 { font-size: 1.25rem; }
+.page-footer h3 { font-size: 1rem; }
+.page-footer ul { margin: 0; padding-left: 18px; }
 
 @media (max-width: 900px) {
   .page-shell { width: min(100% - 40px, 760px); }
@@ -490,7 +494,7 @@ h1 {
   .progress-hint { font-size: 0.75rem; }
   .next-button { min-width: 78px; padding: 7px 10px; font-size: 0.86rem; }
   .story-panel { padding: 19px 17px; }
-  .page-footer { flex-direction: column; gap: 5px; }
+  .page-footer { grid-template-columns: 1fr; gap: 16px; }
   .journal-panel { padding: 18px 14px; }
   .map-panel { padding: 18px 14px; }
   .map-route { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 104px; }
