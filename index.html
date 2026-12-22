@@ -13,7 +13,7 @@
     <header class="topbar">
       <a class="wordmark" href="#spiel" aria-label="Die Wirtin – zum Spiel">
         <span class="wordmark-title">Die Wirtin</span>
-        <span class="wordmark-subtitle">Ein Erzählspiel in acht Szenen</span>
+        <span class="wordmark-subtitle">Ein Erzählspiel in zehn Szenen</span>
       </a>
       <nav class="top-actions" aria-label="Spielmenü">
         <button class="quiet-button" id="map-button" type="button" aria-expanded="false" aria-controls="map-panel">Ortskarte</button>
@@ -32,8 +32,8 @@
         </div>
         <div class="chapter-status" aria-live="polite">
           <span class="status-label">Kapitel</span>
-          <span id="scene-count">1 von 8</span>
-          <progress id="story-progress" value="1" max="8" aria-label="Fortschritt in der Geschichte"></progress>
+          <span id="scene-count">1 von 10</span>
+          <progress id="story-progress" value="1" max="10" aria-label="Fortschritt in der Geschichte"></progress>
         </div>
       </section>
 
@@ -111,7 +111,21 @@
     </main>
 
     <footer class="page-footer">
-      <p>Nach Roald Dahl: <cite>The Landlady</cite> (erstmals erschienen am 28. November 1959).</p>
+      <section aria-labelledby="credits-title">
+        <h2 id="credits-title">Impressum &amp; Quellen</h2>
+        <p>Ein Literaturprojekt der Gruppe Alex, Julius, Tamino und William.</p>
+      </section>
+      <section aria-labelledby="sources-title">
+        <h3 id="sources-title">Quellen</h3>
+        <ul>
+          <li>Roald Dahl: <cite>The Landlady</cite> (1959).</li>
+          <li>Eigene Fortsetzung von William (Schreibtext zum Projekt).</li>
+        </ul>
+      </section>
+      <section aria-labelledby="tools-title">
+        <h3 id="tools-title">Verwendete KI-Werkzeuge</h3>
+        <p>Gemini 4 und ChatGPT (Modell 6).</p>
+      </section>
     </footer>
   </div>
   <script src="scripts/index.js"></script>
