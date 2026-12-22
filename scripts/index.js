@@ -1,122 +1,393 @@
 // Jede Szene enthält die kurze Erzählung und die Dinge, die man untersuchen kann.
 const scenes = [
   {
-    id: "bath",
-    place: "Bath",
-    title: "Die Straße",
-    chapter: "Ankunft",
-    art: "street",
-    alt: "Eine dunkle Straße in Bath mit einer beleuchteten Pension.",
-    intro: "Billy Weaver kommt nach Bath. Noch am selben Abend sucht er nach einer Unterkunft.",
-    summary: "Billy reist nach Bath und sucht am Abend nach einem Zimmer für die Nacht.",
-    hotspots: [
-      { id: "schild", label: "Das Schild", x: 55, y: 47, title: "Ein Zimmer frei", text: "Ein schlichtes Schild weist auf ein Bed & Breakfast hin. Billy braucht ein Zimmer und tritt näher.", note: "Billy entdeckt das Schild der Pension." },
-      { id: "fenster", label: "Das Fenster", x: 36, y: 53, title: "Ein Blick hinein", text: "Im Fenster sieht Billy einen warmen, stillen Salon. Die Pension wirkt einladender als die Hotels, an denen er vorbeigekommen ist.", note: "Der Salon wirkt warm und einladend." },
-      { id: "tuer", label: "Die Haustür", x: 71, y: 63, title: "Ein Schritt hinein", text: "Billy entscheidet sich für die Pension und klingelt.", note: "Billy klingelt an der Tür." }
+    "id": "bath",
+    "place": "Bath",
+    "title": "Die Straße",
+    "chapter": "Ankunft",
+    "art": "street",
+    "alt": "Eine dunkle Straße in Bath mit einer beleuchteten Pension.",
+    "intro": "Billy Weaver kommt nach Bath. Noch am selben Abend sucht er nach einer Unterkunft.",
+    "summary": "Billy reist nach Bath und sucht am Abend nach einem Zimmer für die Nacht.",
+    "hotspots": [
+      {
+        "id": "schild",
+        "label": "Das Schild",
+        "x": 54,
+        "y": 49,
+        "title": "Ein Zimmer frei",
+        "text": "Ein schlichtes Schild weist auf ein Bed & Breakfast hin. Billy braucht ein Zimmer und tritt näher.",
+        "note": "Billy entdeckt das Schild der Pension."
+      },
+      {
+        "id": "fenster",
+        "label": "Das Fenster",
+        "x": 32,
+        "y": 51,
+        "title": "Ein Blick hinein",
+        "text": "Im Fenster sieht Billy einen warmen, stillen Salon. Die Pension wirkt einladender als die Hotels, an denen er vorbeigekommen ist.",
+        "note": "Der Salon wirkt warm und einladend."
+      },
+      {
+        "id": "tuer",
+        "label": "Die Haustür",
+        "x": 71,
+        "y": 60,
+        "title": "Ein Schritt hinein",
+        "text": "Billy entscheidet sich für die Pension und klingelt.",
+        "note": "Billy klingelt an der Tür."
+      }
     ]
   },
   {
-    id: "parlor",
-    place: "Die Pension",
-    title: "Der Salon",
-    chapter: "Ein seltsamer Empfang",
-    art: "parlor",
-    alt: "Der Salon mit einem Kamin, einem ausgestopften Vogel und einem kleinen Hund.",
-    intro: "Billy wird freundlich begrüßt und in den Salon geführt.",
-    summary: "Dort heißt ihn seine Gastgeberin willkommen. Zwei ungewöhnlich lebensechte Tiere fallen Billy ebenfalls auf.",
-    hotspots: [
-      { id: "vogel", label: "Der Vogel", x: 13, y: 41, title: "Still wie ein Bild", text: "Ein ausgestopfter Vogel sitzt regungslos im Käfig. Sein Gefieder sieht aus, als könnte er jeden Augenblick auffliegen.", note: "Im Salon steht ein ausgestopfter Vogel." },
-      { id: "hund", label: "Der Hund", x: 37, y: 81, title: "Ein kleines Haustier", text: "Der ausgestopfte Dackel liegt neben dem Kamin. Sie zählt ihn zu ihren kleinen Haustieren.", note: "Auch der Dackel ist ausgestopft." },
-      { id: "wirtin", label: "Die Wirtin", x: 49, y: 61, title: "Eine freundliche Gastgeberin", text: "Ruhig und zuvorkommend spricht sie mit Billy. So wirken selbst die stillen Tiere im Zimmer beinahe selbstverständlich.", note: "Billy wird freundlich aufgenommen." }
+    "id": "parlor",
+    "place": "Die Pension",
+    "title": "Der Salon",
+    "chapter": "Ein seltsamer Empfang",
+    "art": "parlor",
+    "alt": "Der Salon mit einem Kamin, einem ausgestopften Vogel und einem kleinen Hund.",
+    "intro": "Billy wird freundlich begrüßt und in den Salon geführt.",
+    "summary": "Dort heißt ihn seine Gastgeberin willkommen. Zwei ungewöhnlich lebensechte Tiere fallen Billy ebenfalls auf.",
+    "hotspots": [
+      {
+        "id": "vogel",
+        "label": "Der Vogel",
+        "x": 13,
+        "y": 41,
+        "title": "Still wie ein Bild",
+        "text": "Ein ausgestopfter Vogel sitzt regungslos im Käfig. Sein Gefieder sieht aus, als könnte er jeden Augenblick auffliegen.",
+        "note": "Im Salon steht ein ausgestopfter Vogel."
+      },
+      {
+        "id": "hund",
+        "label": "Der Hund",
+        "x": 37,
+        "y": 81,
+        "title": "Ein kleines Haustier",
+        "text": "Der ausgestopfte Dackel liegt neben dem Kamin. Die Wirtin zählt ihn zu ihren kleinen Haustieren.",
+        "note": "Auch der Dackel ist ausgestopft."
+      },
+      {
+        "id": "wirtin",
+        "label": "Die Wirtin",
+        "x": 49,
+        "y": 61,
+        "title": "Eine freundliche Gastgeberin",
+        "text": "Ruhig und zuvorkommend spricht sie mit Billy. So wirken selbst die stillen Tiere im Zimmer beinahe selbstverständlich.",
+        "note": "Billy wird freundlich aufgenommen."
+      }
     ]
   },
   {
-    id: "guestbook",
-    place: "Der Salon",
-    title: "Das Gästebuch",
-    chapter: "Zwei Namen",
-    art: "book",
-    alt: "Ein aufgeschlagenes Gästebuch auf einem Tisch.",
-    intro: "Beim Eintragen sieht Billy, dass vor ihm nur wenige Gäste in dem Buch stehen.",
-    summary: "Im Gästebuch entdeckt Billy Christopher Mulholland und Gregory Temple. Beide waren vor Jahren zu Gast.",
-    hotspots: [
-      { id: "gaestebuch", label: "Das Gästebuch", x: 50, y: 61, title: "Wenig Einträge", text: "Zwischen den Seiten liegen nur wenige Einträge. Die beiden Namen aus der Vergangenheit stechen sofort heraus.", note: "Im Gästebuch stehen nur wenige Namen." },
-      { id: "namen", label: "Die Namen", x: 59, y: 70, title: "Christopher und Gregory", text: "Christopher Mulholland und Gregory Temple hatten beide in der Pension gewohnt. Über sie spricht die Gastgeberin, als seien sie noch in der Nähe.", note: "Christopher Mulholland und Gregory Temple waren frühere Gäste." },
-      { id: "teetisch", label: "Der Teetisch", x: 23, y: 51, title: "Die Einladung zum Tee", text: "Die Gastgeberin bittet Billy, Platz zu nehmen. Sein Tee steht bereits bereit.", note: "Billy wird zum Tee eingeladen." }
+    "id": "bedroom",
+    "place": "Billys Zimmer",
+    "title": "Das Zimmer für die Nacht",
+    "chapter": "Ankommen",
+    "art": "bedroom",
+    "alt": "Billy packt seinen Koffer auf dem Bett aus.",
+    "intro": "Oben zeigt die Gastgeberin Billy sein Zimmer. Er beginnt auszupacken.",
+    "summary": "Billy richtet sich in seinem Zimmer ein.",
+    "hotspots": [
+      {
+        "id": "bett",
+        "label": "Das Bett",
+        "x": 61,
+        "y": 68,
+        "title": "Ein gemütliches Zimmer",
+        "text": "Das Bett ist vorbereitet. Billy schaut sich in dem gemütlichen Zimmer um.",
+        "note": "Billy bekommt ein vorbereitetes Zimmer."
+      },
+      {
+        "id": "koffer",
+        "label": "Der Koffer",
+        "x": 49,
+        "y": 56,
+        "title": "Auspacken",
+        "text": "Auf dem Bett steht sein offener Koffer. Billy nimmt seine Kleidung heraus.",
+        "note": "Dort packt er seine Sachen aus."
+      },
+      {
+        "id": "ofen",
+        "label": "Der Ofen",
+        "x": 20,
+        "y": 69,
+        "title": "Wärme im Zimmer",
+        "text": "Der Ofen wärmt das Zimmer. Danach geht Billy wieder hinunter, um sich ins Gästebuch einzutragen.",
+        "note": "Danach geht Billy wieder hinunter um sich im Gästebuch einzutragen."
+      }
     ]
   },
   {
-    id: "tea",
-    place: "Der Salon",
-    title: "Die letzte Antwort",
-    chapter: "Der Übergang",
-    art: "tea",
-    alt: "Ein Teetisch neben dem Sofa im stillen Salon.",
-    intro: "Billy sitzt mit der Wirtin im Salon. Sie sagt, die beiden früheren Gäste seien noch da. Dann fragt Billy, ob es in den letzten Jahren weitere Gäste gab.",
-    summary: "Nachdem Billy die ausgestopften Tiere und die früheren Gäste erkannt hat, antwortet sie: »Nein, mein Lieber. Nur Sie.« Das ist Dahls letzter Satz.",
-    hotspots: [
-      { id: "tasse", label: "Die Tasse", x: 49, y: 55, title: "Der Tee", text: "Billy trinkt den Tee. Er schmeckt leicht nach Bittermandeln. Dabei erwähnt sie, dass Mr. Mulholland früher ebenfalls sehr viel Tee getrunken habe.", note: "Billys Tee schmeckt leicht nach Bittermandeln." },
-      { id: "sofa", label: "Billys Blick", x: 48, y: 47, title: "Die früheren Gäste", text: "Billy erfährt, dass Mr. Mulholland und Mr. Temple nie fortgegangen sind. Laut ihr seien sie noch im Haus, beide zusammen im vierten Stock. Billy blickt starr in die Ecke des Zimmers.", note: "Die früheren Gäste sind laut der Wirtin noch im Haus." },
-      { id: "frage", label: "Die letzte Antwort", x: 79, y: 38, title: "Nur Sie", text: "Billy fragt, ob es außer den beiden früheren Gästen in den letzten zwei oder drei Jahren noch jemanden gegeben habe. Sie lächelt: »Nein, mein Lieber. Nur Sie.« Damit endet Dahls Geschichte. Dann gluckst Billy plötzlich leise und trocken. Die Porzellantasse gleitet aus seinen starren Fingern und schlägt auf meinem Teppich auf. Sein Körper sinkt im Sofa zusammen. Als ich meine Hand an seinen Hals lege, fühle ich keinen Puls mehr. Er ist tot.", note: "Dahls letzte Antwort geht ohne Zwischenszene in den ersten Satz der Fortsetzung über." }
+    "id": "guestbook",
+    "place": "Der Salon",
+    "title": "Das Gästebuch",
+    "chapter": "Zwei Namen",
+    "art": "book",
+    "alt": "Ein aufgeschlagenes Gästebuch auf einem Tisch.",
+    "intro": "Nach dem Auspacken kehrt Billy in den Salon zurück und trägt sich ins Gästebuch ein. Auf dem Tisch steht schon Tee bereit.",
+    "summary": "Im Gästebuch entdeckt Billy Christopher Mulholland und Gregory Temple. Beide waren vor Jahren zu Gast.",
+    "hotspots": [
+      {
+        "id": "gaestebuch",
+        "label": "Das Gästebuch",
+        "x": 72,
+        "y": 88,
+        "title": "Wenig Einträge",
+        "text": "Zwischen den Seiten liegen nur wenige Einträge. Die beiden Namen bereits drin stehenden stechen sofort heraus.",
+        "note": "Im Gästebuch stehen nur wenige Namen."
+      },
+      {
+        "id": "namen",
+        "label": "Die Namen",
+        "x": 77,
+        "y": 85,
+        "title": "Christopher und Gregory",
+        "text": "Christopher Mulholland und Gregory Temple hatten beide in der Pension gewohnt. Über sie spricht die ältere Dame, als seien sie noch in der Nähe.",
+        "note": "Christopher Mulholland und Gregory Temple waren frühere Gäste."
+      },
+      {
+        "id": "teetisch",
+        "label": "Der Teetisch",
+        "x": 85,
+        "y": 56,
+        "title": "Die Einladung zum Tee",
+        "text": "Die Gastgeberin bittet Billy, Platz zu nehmen. Sein Tee steht bereits bereit.",
+        "note": "Billy wird zum Tee eingeladen."
+      }
     ]
   },
   {
-    id: "mistake",
-    place: "Die Küche",
-    title: "Der Irrtum",
-    chapter: "Der Irrtum",
-    art: "kitchen",
-    alt: "Eine dunkle Küche mit einer Medizinflasche neben einer Teetasse.",
-    intro: "Ich sacke zusammen und weine. Dann kommt mir ein schrecklicher Gedanke. Hellwach eile ich in die Küche, um meine Brille zu holen.",
-    summary: "Erst jetzt begreift sie, dass Billy tot ist. Beim Zubereiten des Tees hatte sie ihr gefährliches Medikament verwechselt.",
-    hotspots: [
-      { id: "brille", label: "Die Brille", x: 21, y: 64, title: "Ohne Brille", text: "Meine Brille liegt auf dem Küchentisch. Ich setze sie auf und schaue erschrocken zur Arbeitsfläche. Im Dunkeln hatte ich ohne Brille Tee mit meinem Medikament verwechselt.", note: "Meine Brille lag auf dem Küchentisch; ohne sie verwechselte ich Tee und Medikament." },
-      { id: "medizin", label: "Das Medikament", x: 65, y: 56, title: "Ein gefährlicher Irrtum", text: "Das Medikament hatte ich am Tag zuvor aus der Apotheke geholt. Die nette Frau hinter dem Tresen hatte mich gewarnt, dass es bei falscher Einnahme sehr tödlich sei. Ich hatte meinen eigenen Tee mit dem Medikament verwechselt.", note: "Die Apothekerin hatte vor den tödlichen Folgen einer falschen Einnahme gewarnt." },
-      { id: "fenster-kueche", label: "Die Hintertür", x: 21, y: 34, title: "Arthur kommt herein", text: "Ich winkte vom Küchenfenster aus hektisch nach draußen. Nach ein paar Minuten kam mein Nachbar Mr. Henderson durch die Hintertür. Als er Billy auf dem Sofa sah, fragte er: »Was hast du getan?« Ich rief aufgelöst: »Es war ein Unfall, Arthur! Ich hatte meine Brille nicht auf und den Tee mit meinem Medikament verwechselt!« Auch Arthur war kreidebleich. Er sagte sofort, dass wir auf keinen Fall die Polizei rufen dürften.", note: "Arthur kam durch die Hintertür. Er und ich beschlossen, nicht die Polizei zu rufen." }
+    "id": "collapse",
+    "place": "Der Salon",
+    "title": "Billy bricht zusammen",
+    "chapter": "Der Übergang",
+    "art": "collapse",
+    "alt": "Billy sinkt auf dem Sofa zusammen; eine Tasse zerbricht auf dem Teppich.",
+    "intro": "Beim Tee hatte die Gastgeberin erzählt, dass die früheren Gäste noch im Haus seien. Billy blickte starr in die Ecke und fragte nach weiteren Gästen.",
+    "summary": "Billy bricht zusammen. Die Tasse fällt zu Boden, und die Wirtin fühlt keinen Puls mehr.",
+    "hotspots": [
+      {
+        "id": "antwort",
+        "label": "Die Gastgeberin",
+        "x": 16,
+        "y": 65,
+        "title": "Nur Sie",
+        "text": "Billy fragt, ob es in den letzten zwei oder drei Jahren außer den beiden früheren Gästen noch jemanden gegeben habe. Sie lächelt: »Nein, mein Lieber. Nur Sie.« Der Tee hatte leicht nach Bittermandeln geschmeckt.",
+        "note": "Billy ist laut der Gastgeberin der einzige weitere Gast."
+      },
+      {
+        "id": "billy",
+        "label": "Billy",
+        "x": 28,
+        "y": 69,
+        "title": "Ein leises Glucksen",
+        "text": "Dann gluckste Billy plötzlich leise und trocken. Sein Körper sank auf dem Sofa zusammen. Erschrocken beugte sich die Wirtin zu ihm.",
+        "note": "Nachdem Billy ein paar Schlucke vom Tee gedrunken hatte, brach er auf dem Sofa zusammen."
+      },
+      {
+        "id": "tasse",
+        "label": "Die Tasse",
+        "x": 48,
+        "y": 94,
+        "title": "Kein Puls mehr",
+        "text": "Die Porzellantasse glitt aus seinen starren Fingern und schlug auf dem Teppich auf. Als die alte Dame ihre Hand an seinen Hals legte, fühlte sie keinen Puls mehr. Billy war tot.",
+        "note": "Billy ist tot."
+      }
     ]
   },
   {
-    id: "cellar",
-    place: "Im Haus",
-    title: "Die Vergangenheit",
-    chapter: "Die alten Gäste",
-    art: "cellar",
-    alt: "Eine steile Kellertreppe führt hinunter in einen dunklen Raum.",
-    intro: "Arthur und ich durften die Polizei nicht rufen. Wenn in meinem Haus erneut eine Leiche gefunden würde, könnten die früheren Fälle wieder aufgerollt werden.",
-    summary: "John und Arthur ermordeten wegen hoher Wettschulden zwei Gäste im Schlaf und stahlen ihre Wertsachen. John wurde als Täter verdächtigt und sitzt im Gefängnis; Arthur entkam knapp. Gemeinsam verstecken Arthur und die Wirtin Billy im Keller.",
-    hotspots: [
-      { id: "erinnerung", label: "Die Vergangenheit", x: 18, y: 39, title: "John und Arthur", text: "Arthur und mein Ehemann John hatten vor Jahren Christopher Mulholland und Gregory Temple gezielt umgebracht. Beim Pferderennen hatten sie riesige Wettschulden angehäuft und waren bedroht worden. Sie erstickten die beiden Gäste im Schlaf mit Kissen, stahlen ihre Uhren und Wertgegenstände und bezahlten damit ihre Schulden. Als die Polizei ihnen auf die Schliche kam, reichten die Beweise nur, um John als Täter zu verdächtigen. Er sitzt seitdem im Gefängnis; Arthur entkam damals nur knapp. Wenn nun wieder eine Leiche in meinem Haus gefunden würde, könnten die früheren Fälle auffliegen.", note: "John und Arthur ermordeten Christopher Mulholland und Gregory Temple wegen ihrer Wettschulden. John sitzt im Gefängnis; Arthur entkam knapp." },
-      { id: "treppe", label: "Die Kellertreppe", x: 67, y: 55, title: "Billy verschwindet", text: "»Wir müssen ihn hier wegschaffen. Legen wir ihn erst einmal in den Keller, bis wir eine Lösung finden!«, sagte Arthur. Zusammen packten wir Billys Leiche und trugen sie über die knarrenden Stufen hinunter.", note: "Arthur und ich versteckten Billys Leiche im Keller." },
-      { id: "uhr", label: "Drei Tage später", x: 91, y: 14, title: "Es klopft an der Haustür", text: "Drei Tage später kam Arthur zurück, um alles vorzubereiten und die Leiche loszuwerden. Plötzlich klopfte es heftig an der Haustür.", note: "Drei Tage später kehrte Arthur zurück. Dann klopfte es an der Haustür." }
+    "id": "mistake",
+    "place": "Die Küche",
+    "title": "Der Irrtum",
+    "chapter": "Der Irrtum",
+    "art": "kitchen",
+    "alt": "Eine dunkle Küche mit einer Medizinflasche neben einer Teetasse.",
+    "intro": "Die Wirtin sackte weinend zusammen. Dann kam ihr ein schrecklicher Gedanke. Sofort eilte sie in die Küche, um ihre Brille zu holen.",
+    "summary": "Erst jetzt begreift sie, dass Billy tot ist. Beim Zubereiten des Tees hatte sie ihr gefährliches Medikament verwechselt.",
+    "hotspots": [
+      {
+        "id": "brille",
+        "label": "Die Brille",
+        "x": 48,
+        "y": 76,
+        "title": "Ohne Brille",
+        "text": "Auf dem Küchentisch lag ihre Brille. Sie setzte sie auf und schaute erschrocken zur Arbeitsfläche. Im Dunkeln hatte sie Tee mit ihrem Medikament verwechselt.",
+        "note": "Ohne ihre Brille hatte die Wirtin Tee und Medikament verwechselt."
+      },
+      {
+        "id": "medizin",
+        "label": "Das Medikament",
+        "x": 81,
+        "y": 91,
+        "title": "Ein gefährlicher Irrtum",
+        "text": "Am Vortag hatte sie das Medikament aus der Apotheke geholt. Die Frau hinter dem Tresen hatte sie vor den tödlichen Folgen einer falschen Einnahme gewarnt. Nun begriff sie ihren Irrtum.",
+        "note": "Die Apothekerin hatte vor den tödlichen Folgen einer falschen Einnahme gewarnt."
+      },
+      {
+        "id": "fenster-kueche",
+        "label": "Das Küchenfenster",
+        "x": 91,
+        "y": 35,
+        "title": "Arthur kommt herein",
+        "text": "Hektisch winkte die Wirtin vom Küchenfenster aus nach draußen. Nach ein paar Minuten kam ihr Nachbar Mr. Henderson durch die Hintertür. Als er Billy auf dem Sofa sah, fragte er mit einem unruhigen Ton: »Was hast du getan?« Aufgelöst erklärte sie Arthur, es sei ein Unfall gewesen: Ohne ihre Brille habe sie Tee und Medikament verwechselt. Auch Arthur war kreidebleich. Er sagte sofort, dass sie auf keinen Fall die Polizei rufen dürften.",
+        "note": "Arthur, der Nachbar der Wirtin, kam durch die Hintertür herein, nachdem die Wirtin ihn durch das Küchenfenster zu sich gewunken hatte. Gemeinsam beschlossen sie, die Polizei nicht zu rufen."
+      }
     ]
   },
   {
-    id: "arrival",
-    place: "Die Haustür",
-    title: "Besuch aus der Vergangenheit",
-    chapter: "Die Suche nach Billy",
-    art: "door",
-    alt: "Billys Vater und zwei uniformierte Beamte stehen vor der Haustür.",
-    intro: "Als ich die Tür öffnete, stand ein Mann vor mir, der Mr. Weaver ähnlich sah. Neben ihm warteten zwei Männer in Uniform. Sie suchten Billy; ein Nachbar hatte gesehen, wie er meine Pension betrat.",
-    summary: "Billys Vater kommt mit zwei uniformierten Beamten. Während sie die Wirtin befragen, wird Arthur aus dem Keller geholt; ein Beamter trägt Billys Leiche herauf.",
-    hotspots: [
-      { id: "inspektor", label: "Der Inspektor", x: 73, y: 37, title: "Die Suche", text: "»Guten Tag, Madam. Wir suchen meinen Sohn, Billy Weaver. Seine Spur führt uns hierher nach Bath. Ein Nachbar sagte, er habe Billy bei Ihnen eintreten sehen. Darf ich Sie bitten, dass ich und meine zwei Beamten Ihnen ein paar Fragen stellen?«", note: "Billys Vater suchte mit zwei Beamten nach seinem Sohn." },
-      { id: "arthur", label: "Arthur im Keller", x: 51, y: 58, title: "Entdeckt", text: "Bevor ich etwas sagen konnte, drängten sich die Beamten an mir vorbei in den Flur. Ein Beamter rief aus dem Keller. Arthur, der sich dort versteckt hatte, wurde nach oben gezerrt. Hinter ihm trug ein weiterer Beamter Billys leblosen Körper herauf.", note: "Arthur wurde aus dem Keller geholt; ein Beamter brachte Billys Leiche herauf." },
-      { id: "festnahme", label: "Die Anschuldigung", x: 79, y: 56, title: "Wegen Mordes", text: "Nach ein paar Sekunden vielsagender Stille schrie der Inspektor mit Tränen in den Augen: »Sie sind beide festgenommen wegen Mordes!«", note: "Der Inspektor nahm Arthur und mich wegen Mordes fest." }
+    "id": "cellar",
+    "place": "Im Haus",
+    "title": "Im Keller",
+    "chapter": "Die alten Gäste",
+    "art": "cellar",
+    "alt": "Eine steile Kellertreppe führt hinunter in einen dunklen Raum.",
+    "intro": "Arthur und die Wirtin durften die Polizei nicht rufen. Eine weitere Leiche könnte die früheren Fälle wieder aufrollen.",
+    "summary": "Gemeinsam verstecken Arthur und die Wirtin Billy im Keller. Beiden hatten aufgrund ihrer Vergangenheit Angst.",
+    "hotspots": [
+      {
+        "id": "treppe",
+        "label": "Die Kellertreppe",
+        "x": 82,
+        "y": 52,
+        "title": "Billy verschwindet",
+        "text": "»Wir müssen ihn hier wegschaffen. Legen wir ihn erst einmal in den Keller, bis wir eine Lösung finden!«, sagte Arthur. Zusammen packten sie Billys Leiche und trugen sie über die knarrenden Stufen hinunter.",
+        "note": "Arthur und die Wirtin versteckten Billys Leiche im Keller."
+      },
+      {
+        "id": "billy-leiche",
+        "label": "Billys Leiche",
+        "x": 51,
+        "y": 81,
+        "title": "Unten im Keller",
+        "text": "Unten legten sie Billys leblosen Körper auf den Kellerboden. Dort sollte er bleiben, bis sie einen Plan hatten.",
+        "note": "Billys Leiche lag im Keller."
+      },
+      {
+        "id": "zeit",
+        "label": "Der Kalender",
+        "x": 31,
+        "y": 34,
+        "title": "Drei Tage später",
+        "text": "Drei Tage später kam Arthur zurück, um alles vorzubereiten und die Leiche loszuwerden. Dabei erinnerte sich die Wirtin an die früheren Gäste.",
+        "note": "Arthur kehrte drei Tage später zurück."
+      }
     ]
   },
   {
-    id: "shot",
-    place: "Vor der Pension",
-    title: "Der letzte Knall",
-    chapter: "Der Schluss",
-    art: "ending",
-    alt: "Eine Menge sammelt sich vor der Pension; der Inspektor hebt seine Dienstwaffe.",
-    intro: "Sie führten uns hinaus. Ein Polizeiwagen und Schaulustige warteten dort. Als Arthur seine Frau erblickte, verlor er die Fassung.",
-    summary: "Arthur wird erschossen. Der Inspektor richtet seine Waffe auf die Wirtin und schießt. Der Schuss trifft sie; sie stirbt.",
-    hotspots: [
-      { id: "arthur-flucht", label: "Arthurs Flucht", x: 48, y: 80, title: "Ein Fluchtversuch", text: "Als Arthur seine Frau erblickte, riss er sich los und wollte fliehen. Was genau geschah, erkannte ich nicht; alles spielte sich zu schnell ab. Plötzlich fiel ein Schuss. Ich sah, wie Arthur getroffen zusammenbrach und leblos auf dem Kopfsteinpflaster liegen blieb.", note: "Arthur flieht, wird getroffen und bleibt leblos auf dem Pflaster liegen." },
-      { id: "inspektor-waffe", label: "Der Inspektor", x: 74, y: 42, title: "Der letzte Augenblick", text: "Ich drehte den Kopf und sah in die tränenverquollenen Augen des Inspektors. In ihnen erkannte ich nur noch puren Wahnsinn. Er hielt seine Dienstwaffe in der Hand, hob den Arm und zielte direkt auf meinen Kopf. Dann fiel der Schuss. Er traf mich, und ich starb.", note: "Der Inspektor schießt. Die Kugel trifft sie tödlich." }
+    "id": "flashback",
+    "place": "Erinnerung",
+    "title": "Die früheren Gäste",
+    "chapter": "Die Vergangenheit",
+    "art": "flashback",
+    "alt": "Zwei Männer stehen bei zwei leblosen Gästen im Keller.",
+    "intro": "Der Gedanke an einen Polizeibesuch ließ die Gastgeberin an die früheren Gäste denken.",
+    "summary": "John, der Mann der Wirtin, und Arthur ermordeten Christopher Mulholland und Gregory Temple wegen ihrer Wettschulden. John sitzt im Gefängnis; Arthur entkam knapp.",
+    "hotspots": [
+      {
+        "id": "christopher",
+        "label": "Christopher Mulholland",
+        "x": 44,
+        "y": 79,
+        "title": "Christopher und Gregory",
+        "text": "Christopher Mulholland war einer der früheren Gäste. Er wurde im Schlaf von den beiden Männern getötet und seiner Wertsachen beraubt.",
+        "note": "Christopher Mulholland wurden ermordet."
+      },
+      {
+        "id": "gregory",
+        "label": "Gregory Temple",
+        "x": 68,
+        "y": 66,
+        "title": "Christopher und Gregory",
+        "text": "Auch Gregory Temple wurde im Schlaf getötet. Seine Wertsachen wurden ebenfalls gestohlen.",
+        "note": "Gregory Temple wurden ermordet."
+      },
+      {
+        "id": "john",
+        "label": "John",
+        "x": 29,
+        "y": 40,
+        "title": "Die Wettschulden",
+        "text": "Der Mann der Wirtin, John, hatte beim Pferderennen hohe Wettschulden gemacht. Er und Arthur wollten ihre Schulden mit den gestohlenen Wertsachen bezahlen.",
+        "note": "John, der Mann der Wirtin, und Arthur ermodeten früher die zwei Gäste, das sie durch Pferderennen Wettschulden angehäuft hatten."
+      },
+      {
+        "id": "arthur",
+        "label": "Arthur",
+        "x": 42,
+        "y": 40,
+        "title": "Die Wettschulden",
+        "text": "Arthur war Johns Komplize. John wurde verdächtigt und sitzt nun im Gefängnis; Arthur entkam knapp.",
+        "note": "John sitzt seitdem im Gefängnis. Arthur entkam knapp."
+      }
+    ]
+  },
+  {
+    "id": "arrival",
+    "place": "Die Haustür",
+    "title": "Besuch aus der Vergangenheit",
+    "chapter": "Die Suche nach Billy",
+    "art": "door",
+    "alt": "Billys Vater und zwei uniformierte Beamte stehen vor der Haustür.",
+    "intro": "Nach einem heftigen Klopfen öffnete die alte Dame die Tür. Ein Mann, der Mr. Weaver ähnlich sah, stand vor ihr. Neben ihm warteten zwei Männer in Uniform.",
+    "summary": "Billys Vater kommt mit zwei uniformierten Beamten. Während sie die Wirtin befragen, wird Arthur aus dem Keller geholt; ein Beamter trägt Billys Leiche herauf.",
+    "hotspots": [
+      {
+        "id": "wirtin",
+        "label": "Die Wirtin",
+        "x": 45,
+        "y": 52,
+        "title": "An der Haustür",
+        "text": "Die Wirtin öffnete die Tür. Zwei uniformierte Männer warteten vor ihr.",
+        "note": "Die Wirtin öffnet die Tür, nachdem jemand mehrmals laut dgeklopft hatte."
+      },
+      {
+        "id": "weaver",
+        "label": "Mr. Weaver",
+        "x": 77,
+        "y": 49,
+        "title": "Billys Vater",
+        "text": "Der Mann erinnerte sie an Mr. Weaver. Er erklärte, dass er seinen Sohn Billy suche. Ein Nachbar hatte Billy in die Pension gehen sehen.",
+        "note": "Es war Billys Vater mit mehreren Beamten, welche seinen Sohn suchten."
+      },
+      {
+        "id": "handschellen",
+        "label": "Die Handschellen",
+        "x": 65,
+        "y": 65,
+        "title": "Festgenommen",
+        "text": "Die Beamten drängten sich an ihr vorbei. Arthur wurde aus dem Keller geholt, ein weiterer Beamter brachte Billys Leiche herauf. Der Inspektor nahm Arthur und die Wirtin wegen Mordes fest.",
+        "note": "Die Beamten drängten sich an ihr vorbei. Arthur wurde aus dem Keller geholt, ein weiterer Beamter brachte Billys Leiche herauf. Der Inspektor nahm Arthur und die Wirtin wegen Mordes fest."
+      }
+    ]
+  },
+  {
+    "id": "shot",
+    "place": "Vor der Pension",
+    "title": "Der letzte Knall",
+    "chapter": "Der Schluss",
+    "art": "ending",
+    "alt": "Eine Menge sammelt sich vor der Pension; der Inspektor hebt seine Dienstwaffe.",
+    "intro": "Die Beamten führten Arthur und die Wirtin hinaus. Ein Polizeiwagen und Schaulustige warteten dort. Als Arthur seine Frau erblickte, verlor er die Fassung.",
+    "summary": "Arthur wird erschossen. Der Inspektor richtet seine Waffe auf die Wirtin und schießt. Der Schuss trifft sie; sie stirbt.",
+    "hotspots": [
+      {
+        "id": "arthur-flucht",
+        "label": "Arthurs Flucht",
+        "x": 29,
+        "y": 85,
+        "title": "Ein Fluchtversuch",
+        "text": "Sofort riss Arthur sich los und wollte fliehen. Alles ging so schnell, dass die Wirtin kaum etwas erkennen konnte. Plötzlich fiel ein Schuss. Arthur brach getroffen zusammen und blieb leblos auf dem Kopfsteinpflaster liegen.",
+        "note": "Arthur probiert nach der Festnahme zu flieht, wird getroffen und bleibt leblos auf dem Pflaster liegen."
+      },
+      {
+        "id": "inspektor-waffe",
+        "label": "Der Inspektor",
+        "x": 68,
+        "y": 45,
+        "title": "Der letzte Augenblick",
+        "text": "Die alte Dame drehte den Kopf und sah in die tränenverquollenen Augen des Inspektors. Er hob seine Dienstwaffe und zielte auf ihren Kopf. Der Schuss traf sie tödlich.",
+        "note": "Der irre wirkende Inspektor, welcher tränenverquollene Augen hatte, schoss. Die Kugel traf die Wirtin tödlich."
+      }
     ]
   }
 ];
@@ -157,10 +428,18 @@ let foundClues = new Set();
 let visitedScenes = new Set();
 let completedScenes = new Set();
 
-// Für die ersten beiden Szenen liegen eigene Bilddateien im images-Ordner.
+// Die Bilder liegen in derselben Reihenfolge wie die Szenen im images-Ordner.
 const sceneImages = {
-  street: loadSceneImage("images/strasseSceneBild.jpeg", "street"),
-  parlor: loadSceneImage("images/salonSceneBild.jpeg", "parlor")
+  street: loadSceneImage("images/scene1.jpeg", "street"),
+  parlor: loadSceneImage("images/scene2.jpeg", "parlor"),
+  bedroom: loadSceneImage("images/scene3.jpeg", "bedroom"),
+  book: loadSceneImage("images/scene4.jpeg", "book"),
+  collapse: loadSceneImage("images/scene5.jpeg", "collapse"),
+  kitchen: loadSceneImage("images/scene6.jpeg", "kitchen"),
+  cellar: loadSceneImage("images/scene7.jpeg", "cellar"),
+  flashback: loadSceneImage("images/scene8.jpeg", "flashback"),
+  door: loadSceneImage("images/scene9.jpeg", "door"),
+  ending: loadSceneImage("images/scene10.jpeg", "ending")
 };
 
 function loadSceneImage(source, kind) {
